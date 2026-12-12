@@ -10,6 +10,8 @@ Open research into using the original panoramic display of a Peugeot 2008 GT (20
 
 Target archive: **44.07.33.32_NAC-r0, NAC Wave 4**, UpdateID `001315031692686757`. Hardware part number, board revision, display model and live calibration of the reference vehicle have not been acquired. A firmware version alone does not establish hardware compatibility.
 
+**12 December 2026.** The [standalone ARM layout and touch module](docs/validation/whd-layout.md) passed 85 primary geometry checks and 11 recorded list replays. A separate review of the external revision 8 found five non-target sizing regressions. Neither result establishes installation or projection on a head unit.
+
 [Italian project notes](README.it.md) · [Technical findings](docs/TECHNICAL_FINDINGS.md) · [Help wanted](docs/HELP_WANTED.md) · [Reproduction](docs/REPRODUCING.md) · [Contributing](CONTRIBUTING.md)
 
 ## What the research found

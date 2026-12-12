@@ -1,0 +1,265 @@
+{
+  "scope": "Standalone C geometry on emulated ARM, recorded original lists as input",
+  "capture_sha256": "b6e3b2c5098d5e6d2e72177c988ad40ab6ab8cc268c8ead7a15f88394cc55606",
+  "arm_text_sha256": "41e2e3e5cac72ae8c7186d88afd9500d4ab7d704cca15ad8a0a8b6ef7e6e3a41",
+  "replay_cases_passed": 11,
+  "cases": [
+    {
+      "case": "SD_control",
+      "action": "unchanged"
+    },
+    {
+      "case": "720p_control_enum_0",
+      "action": "unchanged"
+    },
+    {
+      "case": "720p_control_enum_4",
+      "action": "unchanged"
+    },
+    {
+      "case": "720p_control_enum_5",
+      "action": "unchanged"
+    },
+    {
+      "case": "1080p_control",
+      "action": "unchanged"
+    },
+    {
+      "case": "1080p_horizontal_margin_control",
+      "action": "unchanged"
+    },
+    {
+      "case": "adjacent_width_control",
+      "action": "unchanged"
+    },
+    {
+      "case": "adjacent_height_control",
+      "action": "unchanged"
+    },
+    {
+      "case": "exact_WHD_enum_4",
+      "action": "panoramic"
+    },
+    {
+      "case": "exact_WHD_enum_5",
+      "action": "panoramic"
+    },
+    {
+      "case": "exact_WHD_without_1080p",
+      "action": "panoramic"
+    }
+  ],
+  "primary_cases": {
+    "passed": 85,
+    "panoramic": 3,
+    "unchanged": 82
+  },
+  "controls": {
+    "unchanged_or_invalid_lists": 15,
+    "ordered_mode_subsets": 30,
+    "null_arguments_checked": true
+  },
+  "profiles": [
+    {
+      "mode": 3,
+      "geometry": {
+        "frame": [
+          1920,
+          1080
+        ],
+        "total_margins": [
+          0,
+          360
+        ],
+        "source_ltrb": [
+          0,
+          180,
+          1920,
+          900
+        ],
+        "destination_ltrb": [
+          0,
+          0,
+          1920,
+          720
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "logical_frame_xywh": [
+          0,
+          -180,
+          1920,
+          1080
+        ],
+        "logical_total_margins": [
+          0,
+          360
+        ]
+      },
+      "axis_and_corner_checks": 2644,
+      "outside_checks": 4,
+      "measured_crop_whxy": [
+        1920,
+        720,
+        0,
+        180
+      ],
+      "rendering": {
+        "displayed_frame_size": [
+          1920,
+          720
+        ],
+        "decoded_frames": 30,
+        "corner_markers_observed_in_all_frames": 4,
+        "black_control_samples_per_frame": 0,
+        "expected_square_width_and_height": 40,
+        "measured_square_width_range": [
+          40,
+          40
+        ],
+        "measured_square_height_range": [
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "mode": 2,
+      "geometry": {
+        "frame": [
+          1280,
+          720
+        ],
+        "total_margins": [
+          0,
+          240
+        ],
+        "source_ltrb": [
+          0,
+          120,
+          1280,
+          600
+        ],
+        "destination_ltrb": [
+          0,
+          0,
+          1920,
+          720
+        ],
+        "scale": [
+          3,
+          2
+        ],
+        "logical_frame_xywh": [
+          0,
+          -180,
+          1920,
+          1080
+        ],
+        "logical_total_margins": [
+          0,
+          360
+        ]
+      },
+      "axis_and_corner_checks": 2644,
+      "outside_checks": 4,
+      "measured_crop_whxy": [
+        1280,
+        480,
+        0,
+        120
+      ],
+      "rendering": {
+        "displayed_frame_size": [
+          1920,
+          720
+        ],
+        "decoded_frames": 30,
+        "corner_markers_observed_in_all_frames": 4,
+        "black_control_samples_per_frame": 0,
+        "expected_square_width_and_height": 60,
+        "measured_square_width_range": [
+          60,
+          60
+        ],
+        "measured_square_height_range": [
+          60,
+          60
+        ]
+      }
+    },
+    {
+      "mode": 1,
+      "geometry": {
+        "frame": [
+          800,
+          480
+        ],
+        "total_margins": [
+          0,
+          180
+        ],
+        "source_ltrb": [
+          0,
+          90,
+          800,
+          390
+        ],
+        "destination_ltrb": [
+          0,
+          0,
+          1920,
+          720
+        ],
+        "scale": [
+          12,
+          5
+        ],
+        "logical_frame_xywh": [
+          0,
+          -216,
+          1920,
+          1152
+        ],
+        "logical_total_margins": [
+          0,
+          432
+        ]
+      },
+      "axis_and_corner_checks": 2644,
+      "outside_checks": 4,
+      "measured_crop_whxy": [
+        800,
+        300,
+        0,
+        90
+      ],
+      "rendering": {
+        "displayed_frame_size": [
+          1920,
+          720
+        ],
+        "decoded_frames": 30,
+        "corner_markers_observed_in_all_frames": 4,
+        "black_control_samples_per_frame": 0,
+        "expected_square_width_and_height": 96,
+        "measured_square_width_range": [
+          96,
+          96
+        ],
+        "measured_square_height_range": [
+          96,
+          96
+        ]
+      }
+    }
+  ],
+  "firmware_code_executed": false,
+  "revision_7_retested": false,
+  "phone_tested": false,
+  "physical_nac_tested": false,
+  "installation_verified": false,
+  "installable": false
+}

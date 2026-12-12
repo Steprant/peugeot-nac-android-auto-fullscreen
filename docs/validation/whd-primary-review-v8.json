@@ -1,0 +1,159 @@
+{
+  "scope": "Isolated automatic margin and primary HMI fragments with recorded frame selection",
+  "display_plan_sha256": "f81c8f6d11f050ad1d4880814e2ef70c3f892fe3c17e2f659927dae8a0b468d4",
+  "cases": 85,
+  "target_cases": 3,
+  "target_mismatches": 0,
+  "control_mismatches": 5,
+  "differences": [
+    {
+      "request": "panoramic_720p",
+      "visible": [
+        1280,
+        480
+      ],
+      "screen_class": 0,
+      "target": false,
+      "selected_frame": [
+        1280,
+        720
+      ],
+      "margins": [
+        0,
+        240
+      ],
+      "expected_hmi": [
+        0,
+        240,
+        1280,
+        720
+      ],
+      "actual_hmi": [
+        0,
+        360,
+        1920,
+        1080
+      ]
+    },
+    {
+      "request": "panoramic_720p",
+      "visible": [
+        1280,
+        480
+      ],
+      "screen_class": 1,
+      "target": false,
+      "selected_frame": [
+        1280,
+        720
+      ],
+      "margins": [
+        0,
+        240
+      ],
+      "expected_hmi": [
+        0,
+        240,
+        1280,
+        720
+      ],
+      "actual_hmi": [
+        0,
+        360,
+        1920,
+        1080
+      ]
+    },
+    {
+      "request": "panoramic_720p",
+      "visible": [
+        1280,
+        480
+      ],
+      "screen_class": 2,
+      "target": false,
+      "selected_frame": [
+        1280,
+        720
+      ],
+      "margins": [
+        0,
+        240
+      ],
+      "expected_hmi": [
+        0,
+        240,
+        1280,
+        720
+      ],
+      "actual_hmi": [
+        0,
+        360,
+        1920,
+        1080
+      ]
+    },
+    {
+      "request": "panoramic_720p",
+      "visible": [
+        1280,
+        480
+      ],
+      "screen_class": 3,
+      "target": false,
+      "selected_frame": [
+        1280,
+        720
+      ],
+      "margins": [
+        0,
+        240
+      ],
+      "expected_hmi": [
+        0,
+        240,
+        1280,
+        720
+      ],
+      "actual_hmi": [
+        0,
+        360,
+        1920,
+        1080
+      ]
+    },
+    {
+      "request": "panoramic_720p",
+      "visible": [
+        1280,
+        480
+      ],
+      "screen_class": 6,
+      "target": false,
+      "selected_frame": [
+        1280,
+        720
+      ],
+      "margins": [
+        0,
+        240
+      ],
+      "expected_hmi": [
+        0,
+        240,
+        1280,
+        720
+      ],
+      "actual_hmi": [
+        0,
+        360,
+        1920,
+        1080
+      ]
+    }
+  ],
+  "all_match": false,
+  "full_list_audit_run": false,
+  "physical_nac_tested": false,
+  "installation_verified": false
+}

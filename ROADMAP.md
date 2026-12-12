@@ -2,6 +2,8 @@
 
 L’obiettivo è usare tutta la larghezza del display originale da 10″ della Peugeot 2008 GT 2020, con NAC Wave 4 `44.07.33.32_NAC-r0` e Xiaomi 14 via USB. Lo sviluppo è circoscritto a una soluzione software con l’hardware di serie.
 
+**12 dicembre 2026.** Il [modulo video e touch indipendente](docs/validation/whd-layout.md) supera 85 prove sui profili principali e 11 sulle liste registrate in emulazione ARM. La verifica separata della revisione 8 esterna trova cinque differenze nelle finestre 1280 × 480. Il NAC deve ancora assegnare alla proiezione l’intera superficie. Non è disponibile una build installabile sulla vettura.
+
 L’integrità del pacchetto da PC è stata verificata e i quattro profili per il simulatore Android Auto sono pronti. Restano da provare la proiezione con il telefono e il funzionamento sul NAC. [Build da PC](https://github.com/Steprant/peugeot-nac-android-auto-fullscreen/commit/c0899fdd67399dd079d5aef9cd5a5d0cf65840ad) · [Profili del simulatore](docs/validation/dhu/README.md)
 
 **Misura di riferimento · riscontro indipendente acquisito.** Tre prove pubbliche della 2008 corroborano la geometria WHD e l’area centrale stimata in 7,16″ di diagonale. La misura sul modello esatto con firmware 44.07.33.32 resta da acquisire tramite una prova indipendente. [Riscontri e calcoli](docs/validation/fullscreen-options.md#riscontri-sullo-schermo-europeo)

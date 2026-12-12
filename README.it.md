@@ -1,5 +1,9 @@
 # Peugeot 2008 Android Auto fullscreen
 
+**12 dicembre 2026.** Il [nuovo modulo video e touch](docs/validation/whd-layout.md) è stato verificato in emulazione ARM. Resta da integrare nel sistema di bordo. Non è disponibile un aggiornamento USB per il fullscreen.
+
+## Risultati storici
+
 Revisione 4 del 30 ottobre 2026. Il prototipo coordinato sviluppato nella revisione 3 per 44.07.33.32_NAC-r0 resta invariato: geometria Android Auto, fasce laterali, ritaglio video e coordinate touch. La cartella installazione_v4 aggiunge audit dei controlli di firma, kernel e avvio, con 25 nuovi test superati.
 
 L’installazione senza chiave OEM resta un percorso condizionato da verificare. La pista principale è il controllo transitorio degli argomenti dell’avvio originale, non ancora dimostrato sulla scheda. Leggere prima installazione_v4/README.md e PROVA_BANCO_DA_ESEGUIRE.md nella stessa cartella.
