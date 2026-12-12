@@ -45,6 +45,17 @@ Le [quattro risposte HTTP del 12 dicembre](distribution-headers-2026-12-12.json)
 
 Il [manuale Peugeot 2008 del 2020, pagina 26](https://public.servicebox.peugeot.com/APddb/modeles/2008.p2/eGuide_p24_ed01-20/pdfs/9999_9999_402_en-GB.pdf#page=28) descrive le fasce permanenti. [MyPeugeot](https://mypeugeot.peugeot.it/) offre gli aggiornamenti del touchscreen. Non ho trovato un aggiornamento documentato che abiliti questa modalità sulla 2008 in esame. Le app [WebPortal v1](https://developer.groupe-psa.io/webportal/v1/overview/infotainment-system/) dispongono di un’area distinta dalla proiezione e [non possono riprodurre video](https://developer.groupe-psa.io/webportal/v1/application/assets/). La proposta esterna segnalata il 9 dicembre richiede hardware aggiuntivo ed esclude dal proprio ambito la modifica dell’app Android Auto. Nessun pacchetto USB personalizzato è stato generato.
 
+### Verifica delle opzioni di installazione sul NAC di serie
+
+| Opzione controllata | Riscontro nella documentazione del costruttore |
+| --- | --- |
+| Impostazione `fullscreen` | [Stellantis distingue il NAC con WebPortal v1 dal sistema IVI con v2](https://developer.groupe-psa.io/webportal/). Il parametro [HMI.actionbarWindowDialog](https://developer.groupe-psa.io/webportal/v2/api-reference/hmi-actionbarwindowdialog) riguarda una finestra di dialogo di IVI. Non assegna spazio ad Android Auto sul NAC. |
+| Comandi per le fasce laterali | Nell’[elenco delle API v1](https://developer.groupe-psa.io/webportal/v1/api-reference/list/), [hide](https://developer.groupe-psa.io/webportal/v1/api-reference/hmi-webbrowser-hide.html) e [show](https://developer.groupe-psa.io/webportal/v1/api-reference/hmi-webbrowser-show.html) segnalano quando il browser perde o riceve il focus. Nessun comando HMI pubblicato consente all’app di ridimensionare la proiezione. |
+| Distribuzione come app | [Stellantis](https://developer.groupe-psa.io/webportal/v1/overview/app-validation/) assegna l’identificativo, convalida e distribuisce le app web. Questo canale non documenta il caricamento di moduli C nativi da USB. |
+| Configurazione in officina | [Service Box](https://public.servicebox.peugeot.com/aides/DOC_OI/AP/documents/it_IT/AIDE/9905/navigation_apoi.html?id=sous_menu1%7C1_0) richiede il VIN o VIS per i bollettini tecnici. I bollettini della singola vettura restano da verificare. |
+
+Il dato utile per procedere è il riferimento preciso di un aggiornamento o di una configurazione autorizzata per **Connect Nav Wave 4 con display da 10″** che estenda la superficie di proiezione alle due fasce laterali. L’ingrandimento di Maps nella finestra centrale non verifica questa funzione. Per la verifica di compatibilità con il costruttore usare un canale privato e tenere gli identificativi della vettura fuori dal repository.
+
 ## Riproduzione
 
 Dalla radice del progetto con Python 3.12, le dipendenze in `requirements.txt`, FFmpeg con libx264 e Zig 0.13.0. È possibile omettere `--video` per eseguire le prove aritmetiche senza FFmpeg. Il file oggetto ARM viene compilato in una cartella temporanea. La prova esaustiva su PC è stata eseguita con GCC 14.2 e Zig 0.13.0.
