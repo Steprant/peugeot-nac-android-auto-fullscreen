@@ -1,6 +1,6 @@
 # Verifica indipendente delle opzioni fullscreen
 
-Aggiornamento del 26 novembre 2026. Veicolo di riferimento: Peugeot 2008 GT 2020, display originale da 10″, NAC Wave 4 con firmware `44.07.33.32_NAC-r0`, Android Auto via USB.
+Aggiornamento del 12 dicembre 2026. Il veicolo di riferimento è la Peugeot 2008 GT 2020 con display originale da 10″, NAC Wave 4, firmware `44.07.33.32_NAC-r0` e Android Auto via USB.
 
 Il requisito attuale del progetto è una soluzione esclusivamente software sull'hardware originale.
 
@@ -49,6 +49,16 @@ La ricerca software deve quindi verificare una configurazione supportata o un ag
 La guida Stellantis alle app WebPortal v1 esclude la riproduzione video. Un lettore sviluppato per quel portale non offre quindi un percorso documentato per visualizzare il flusso Android Auto sul NAC. [Formati multimediali ammessi](https://developer.groupe-psa.io/webportal/v1/application/assets/)
 
 Peugeot documenta operazioni di configurazione tramite DiagBox per i riparatori. I bollettini specifici in Service Box richiedono l'identificazione della vettura tramite VIN/VIS. Nelle fonti pubbliche consultate non è emerso un bollettino o parametro d'officina che attivi la proiezione Android Auto a tutta larghezza sulla 2008 GT 2020. I bollettini riservati alla singola vettura non sono stati consultati. [Guida italiana di Service Box](https://public.servicebox.peugeot.com/aides/DOC_OI/AP/documents/it_IT/AIDE/9905/navigation_apoi.html) · [Descrizione del servizio diagnostico Peugeot](https://public.servicebox.peugeot.com/cgv/AP/A2DR_ctc_en.pdf)
+
+## Filmati di sistemi indicati come NAC Wave 4
+
+Il 12 dicembre 2026 abbiamo esaminato i fotogrammi di anteprima pubblicati da YouTube a intervalli di un secondo. Le date e i titoli provengono dai metadati dei video.
+
+Nel [filmato di Илья Бойков del 20 novembre](https://www.youtube.com/watch?v=-0-UqBm5s-I) l'interfaccia di Android Auto occupa l'intera larghezza visibile dello schermo centrale, senza le fasce del climatizzatore. Si vedono la mappa nei primi dieci secondi, le [viste di parcheggio dal secondo 11](https://www.youtube.com/watch?v=-0-UqBm5s-I&t=11s) e il [ritorno alla mappa al secondo 56](https://www.youtube.com/watch?v=-0-UqBm5s-I&t=56s). Il passaggio fra queste viste è un utile riferimento per il collaudo.
+
+Nel [filmato di 無稽 del 25 ottobre](https://www.youtube.com/watch?v=2QWDm2D3Hfc) si vedono CarPlay, i menu del veicolo e il climatizzatore. I fotogrammi esaminati non documentano Android Auto.
+
+In entrambi i casi l'identificazione come Wave 4 proviene dal titolo. Le immagini non permettono di verificare il firmware, il collegamento USB, il funzionamento del touch ai due bordi o le modifiche apportate all'unità. Nessuno dei due video dimostra l'uso di Open My NAC o del prototipo di questo repository. L'autore di Open My NAC ha precisato su Forum Peugeot nel dicembre 2026 che il suo progetto non include la modifica per il fullscreen.
 
 ## Moduli per il display originale
 
